@@ -1,0 +1,19 @@
+API/registerService/node_modules
+client/node_modules/
+events/node_modules/
+reviews/node_modules/
+node_modules/
+event-loader/node_modules
+API/database/firebase.json
+auth-service/db/firebase.js
+events/db/firebase.js
+events-loader/db/firebase.js
+profile-service/db/firebase.js
+reviews/db/firebase.js
+# secrets
+*.env
+*.env.*
+*firebase-adminsdk*.json
+serviceAccount*.json
+reviews/*firebase-adminsdk*.json
+
